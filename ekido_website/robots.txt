@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://ekido.hhw31.com/sitemap.xml

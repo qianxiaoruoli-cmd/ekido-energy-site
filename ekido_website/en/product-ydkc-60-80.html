@@ -1,0 +1,1255 @@
+<!DOCTYPE html>
+<!DOCTYPE html>
+
+<html lang="en">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1" name="viewport"/>
+<title>YDKC-60-80 DC Fast Charger | Ekido New Energy Co., Ltd.</title>
+<meta name="description" content="A balanced standard model for sites that need more charging speed than entry-level DC chargers while avoiding the scale of high-output systems." />
+<style>
+    :root {
+      --navy: #132744;
+      --navy-deep: #071827;
+      --green: #15945c;
+      --green-dark: #0d7447;
+      --mint: #eefaf4;
+      --light: #f7fafc;
+      --line: #e6edf3;
+      --text: #102033;
+      --muted: #607184;
+      --shadow: 0 18px 46px rgba(19, 39, 68, 0.10);
+    }
+
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Hiragino Kaku Gothic ProN", "Yu Gothic", "YuGothic", "Noto Sans JP", "Segoe UI", sans-serif;
+      color: var(--text);
+      background: #fff;
+      line-height: 1.75;
+    }
+    a { color: inherit; text-decoration: none; }
+    img { max-width: 100%; display: block; }
+    .container { width: min(1180px, calc(100% - 40px)); margin: 0 auto; }
+
+    .header {
+      position: sticky;
+      top: 0;
+      z-index: 50;
+      background: rgba(255,255,255,.94);
+      backdrop-filter: blur(14px);
+      border-bottom: 1px solid var(--line);
+    }
+
+    .nav {
+      height: 76px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 28px;
+    }
+
+    .brand-text {
+      color: var(--navy);
+      font-weight: 900;
+      font-size: 22px;
+      letter-spacing: .02em;
+    }
+
+    .nav-links {
+      display: flex;
+      align-items: center;
+      gap: 24px;
+      color: var(--navy);
+      font-weight: 700;
+      font-size: 14px;
+    }
+
+    .nav-actions {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+    }
+
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      min-height: 48px;
+      border-radius: 999px;
+      padding: 0 22px;
+      font-weight: 800;
+      border: 1px solid transparent;
+      transition: .25s ease;
+    }
+
+    .btn-primary {
+      background: var(--green);
+      color: #fff;
+      box-shadow: 0 12px 28px rgba(21, 148, 92, .20);
+    }
+
+    .btn-primary:hover { background: var(--green-dark); }
+    .btn-secondary {
+      background: #fff;
+      color: var(--navy);
+      border-color: var(--line);
+    }
+    .btn-secondary:hover { border-color: rgba(21,148,92,.38); color: var(--green); }
+
+    .hero {
+      background:
+        linear-gradient(90deg, rgba(255,255,255,.96), rgba(255,255,255,.90)),
+        radial-gradient(circle at 88% 20%, rgba(21,148,92,.12), transparent 34%),
+        linear-gradient(135deg, #f7fafc, #ffffff);
+      padding: 72px 0 62px;
+      border-bottom: 1px solid var(--line);
+    }
+
+    .label {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      padding: 10px 16px;
+      border-radius: 999px;
+      background: rgba(21,148,92,.08);
+      color: var(--green);
+      font-weight: 900;
+      letter-spacing: .12em;
+      font-size: 12px;
+    }
+
+    h1 {
+      margin: 18px 0 0;
+      color: var(--navy-deep);
+      font-size: clamp(40px, 5vw, 60px);
+      line-height: 1.14;
+      letter-spacing: -.04em;
+    }
+
+    .hero p {
+      margin: 20px 0 0;
+      max-width: 820px;
+      color: var(--muted);
+      font-size: 17px;
+      line-height: 2;
+    }
+
+    section {
+      padding: 78px 0;
+    }
+
+    .section-head {
+      margin-bottom: 28px;
+    }
+    .section-head h2 {
+      margin: 16px 0 0;
+      color: var(--navy);
+      font-size: clamp(30px, 3vw, 42px);
+      line-height: 1.28;
+      letter-spacing: -.03em;
+    }
+    .section-head p {
+      margin: 16px 0 0;
+      color: var(--muted);
+      max-width: 820px;
+      line-height: 1.95;
+    }
+
+    .note-box {
+      margin-top: 18px;
+      background: #f8fcfa;
+      border: 1px solid rgba(21,148,92,.18);
+      border-radius: 20px;
+      padding: 18px 22px;
+      color: #47576a;
+      font-size: 14px;
+      line-height: 1.9;
+    }
+
+    .products-grid {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 24px;
+      align-items: stretch;
+    }
+
+    .product-card {
+      background: #fff;
+      border: 1px solid var(--line);
+      border-radius: 26px;
+      overflow: hidden;
+      box-shadow: var(--shadow);
+      display: flex;
+      flex-direction: column;
+      height: 100%;
+    }
+
+    .product-visual {
+      background: linear-gradient(135deg, #fbfdff, #f5faf7);
+      padding: 20px;
+      border-bottom: 1px solid var(--line);
+    }
+
+    .product-visual img {
+      width: 100%;
+      border-radius: 18px;
+    }
+
+    .product-body {
+      padding: 28px;
+      display: flex;
+      flex-direction: column;
+      flex: 1;
+    }
+
+    .product-tag {
+      display: inline-block;
+      color: var(--green);
+      font-size: 12px;
+      font-weight: 900;
+      letter-spacing: .16em;
+      margin-bottom: 12px;
+    }
+
+    .product-body h3 {
+      margin: 0;
+      color: var(--navy);
+      font-size: 24px;
+      line-height: 1.42;
+      min-height: 68px;
+    }
+
+    .product-model {
+      margin-top: 10px;
+      color: #405266;
+      font-size: 14px;
+      font-weight: 850;
+      line-height: 1.8;
+    }
+
+    .product-body p {
+      margin: 14px 0 0;
+      color: var(--muted);
+      line-height: 1.95;
+      font-size: 15px;
+    }
+
+    .summary-grid {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 18px;
+      margin-top: 26px;
+    }
+
+    .summary-card {
+      background: #fff;
+      border: 1px solid var(--line);
+      border-radius: 22px;
+      padding: 24px;
+      box-shadow: 0 10px 28px rgba(19,39,68,.045);
+    }
+
+    .summary-card span {
+      display: block;
+      color: var(--green);
+      font-size: 12px;
+      font-weight: 900;
+      letter-spacing: .16em;
+      margin-bottom: 12px;
+    }
+
+    .summary-card h3 {
+      margin: 0;
+      color: var(--navy);
+      font-size: 20px;
+      line-height: 1.45;
+    }
+
+    .summary-card p {
+      margin: 10px 0 0;
+      color: var(--muted);
+      line-height: 1.9;
+      font-size: 14px;
+    }
+
+    .cta {
+      background: linear-gradient(135deg, var(--navy), #183b5d);
+      color: #fff;
+      border-radius: 30px;
+      padding: 42px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 24px;
+      box-shadow: 0 18px 46px rgba(19,39,68,.16);
+    }
+
+    .cta h2 {
+      margin: 0;
+      font-size: 30px;
+      line-height: 1.35;
+    }
+    .cta p {
+      margin: 12px 0 0;
+      color: #d8e2eb;
+      line-height: 1.85;
+    }
+
+    footer {
+      background: #263341;
+      color: #fff;
+      margin-top: 80px;
+    }
+
+    .footer-main {
+      padding: 54px 0 24px;
+      display: grid;
+      grid-template-columns: repeat(4, minmax(0, 1fr));
+      gap: 28px;
+    }
+
+    .footer-col h3 {
+      margin: 0 0 16px;
+      font-size: 18px;
+      line-height: 1.4;
+    }
+
+    .footer-col a, .footer-col p {
+      display: block;
+      color: rgba(255,255,255,.86);
+      font-size: 14px;
+      line-height: 1.95;
+      margin: 0 0 10px;
+    }
+
+    .footer-bottom {
+      border-top: 1px solid rgba(255,255,255,.10);
+      padding: 16px 0 24px;
+      color: rgba(255,255,255,.64);
+      font-size: 13px;
+    }
+
+    @media (max-width: 1040px) {
+      .nav-links { display: none; }
+      .products-grid, .summary-grid, .footer-main {
+        grid-template-columns: 1fr;
+      }
+      .cta {
+        flex-direction: column;
+        align-items: flex-start;
+      }
+    }
+
+    @media (max-width: 780px) {
+      .hero { padding: 56px 0 50px; }
+      section { padding: 60px 0; }
+      .product-body h3 { min-height: 0; font-size: 22px; }
+      .cta { padding: 30px; }
+      .nav-actions .btn-secondary { display: none; }
+      .brand-text { font-size: 20px; }
+    }
+  
+
+/* ===== Official unified header override for products page ===== */
+.site-header {
+  position: sticky !important;
+  top: 0 !important;
+  z-index: 999 !important;
+  background: #fff !important;
+  border-bottom: 1px solid var(--line) !important;
+}
+
+.site-header .header-top {
+  background: #f4f7f9 !important;
+  border-bottom: 1px solid var(--line) !important;
+  font-size: 12px !important;
+  color: #5d6b7b !important;
+}
+
+.site-header .header-top-inner {
+  height: 34px !important;
+  display: flex !important;
+  align-items: center !important;
+  justify-content: space-between !important;
+  gap: 20px !important;
+}
+
+.site-header .header-top-links {
+  display: flex !important;
+  gap: 18px !important;
+  font-weight: 700 !important;
+}
+
+.site-header .header-main {
+  background: rgba(255,255,255,.96) !important;
+  backdrop-filter: blur(14px) !important;
+}
+
+.site-header .nav {
+  height: 78px !important;
+  display: flex !important;
+  align-items: center !important;
+  justify-content: space-between !important;
+  gap: 28px !important;
+}
+
+.site-header .brand-logo {
+  display: flex !important;
+  align-items: center !important;
+  flex: 0 0 auto !important;
+}
+
+.site-header .brand-logo img {
+  display: block !important;
+  width: 180px !important;
+  max-width: 180px !important;
+  height: auto !important;
+  object-fit: contain !important;
+}
+
+.site-header .menu {
+  display: flex !important;
+  align-items: center !important;
+  justify-content: center !important;
+  gap: 24px !important;
+  color: #26394f !important;
+  font-size: 14px !important;
+  font-weight: 700 !important;
+  white-space: nowrap !important;
+}
+
+.site-header .menu a {
+  position: relative !important;
+  padding: 28px 0 !important;
+}
+
+.site-header .menu a::after {
+  content: "" !important;
+  position: absolute !important;
+  left: 0 !important;
+  right: 0 !important;
+  bottom: 17px !important;
+  height: 2px !important;
+  background: var(--green) !important;
+  transform: scaleX(0) !important;
+  transform-origin: left !important;
+  transition: .2s ease !important;
+}
+
+.site-header .menu a:hover,
+.site-header .menu a.is-current {
+  color: var(--green) !important;
+}
+
+.site-header .menu a:hover::after,
+.site-header .menu a.is-current::after {
+  transform: scaleX(1) !important;
+}
+
+.site-header .nav-actions {
+  display: flex !important;
+  align-items: center !important;
+  gap: 10px !important;
+}
+
+.site-header .btn {
+  display: inline-flex !important;
+  align-items: center !important;
+  justify-content: center !important;
+  min-height: 46px !important;
+  padding: 0 22px !important;
+  border-radius: 999px !important;
+  font-size: 14px !important;
+  font-weight: 800 !important;
+  letter-spacing: .02em !important;
+  border: 1px solid transparent !important;
+}
+
+.site-header .btn-primary {
+  background: var(--green) !important;
+  color: #fff !important;
+  box-shadow: 0 12px 26px rgba(21,148,92,.18) !important;
+}
+
+.site-header .btn-secondary {
+  background: #fff !important;
+  color: var(--navy) !important;
+  border-color: var(--line) !important;
+}
+
+@media (max-width: 1040px) {
+  .site-header .nav {
+    height: auto !important;
+    min-height: 70px !important;
+    flex-wrap: wrap !important;
+    padding: 14px 0 !important;
+  }
+  .site-header .menu {
+    order: 3 !important;
+    width: 100% !important;
+    justify-content: flex-start !important;
+    overflow-x: auto !important;
+    padding-bottom: 4px !important;
+  }
+  .site-header .brand-logo img {
+    width: 138px !important;
+    max-width: 138px !important;
+  }
+}
+
+@media (max-width: 780px) {
+  .site-header .header-top {
+    display: none !important;
+  }
+  .site-header .nav-actions .btn-secondary {
+    display: none !important;
+  }
+  .site-header .menu {
+    gap: 18px !important;
+    font-size: 13px !important;
+  }
+}
+
+  
+
+/* ===== Mobile menu + language switch ===== */
+.mobile-menu-toggle {
+  display: none;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  min-height: 42px;
+  padding: 0 16px;
+  border: 1px solid var(--line);
+  border-radius: 999px;
+  background: #fff;
+  color: var(--navy);
+  font-weight: 900;
+  font-size: 13px;
+  letter-spacing: .04em;
+  cursor: pointer;
+}
+
+.mobile-menu-lines {
+  width: 16px;
+  height: 11px;
+  position: relative;
+  display: inline-block;
+  border-top: 2px solid currentColor;
+  border-bottom: 2px solid currentColor;
+}
+
+.mobile-menu-lines::before {
+  content: "";
+  position: absolute;
+  left: 0;
+  right: 0;
+  top: 3px;
+  height: 2px;
+  background: currentColor;
+}
+
+.language-switch {
+  height: 36px;
+  display: inline-flex;
+  align-items: center;
+  border: 1px solid var(--line);
+  border-radius: 999px;
+  background: #fff;
+  overflow: hidden;
+  flex: 0 0 auto;
+}
+
+.language-switch a {
+  height: 100%;
+  min-width: 42px;
+  padding: 0 11px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  color: #435267;
+  font-size: 12px;
+  font-weight: 900;
+  letter-spacing: .06em;
+  border-right: 1px solid var(--line);
+}
+
+.language-switch a:last-child {
+  border-right: 0;
+}
+
+.language-switch a:hover {
+  color: var(--green);
+  background: #f8fcfa;
+}
+
+.language-switch .is-current-lang {
+  color: #fff !important;
+  background: var(--navy);
+}
+
+@media (max-width: 1040px) {
+  .site-header .nav {
+    height: auto !important;
+    min-height: 70px !important;
+    flex-wrap: wrap !important;
+    padding: 14px 0 !important;
+    gap: 14px !important;
+  }
+
+  .site-header .brand-logo img {
+    width: 138px !important;
+    max-width: 138px !important;
+  }
+
+  .site-header .mobile-menu-toggle {
+    display: inline-flex !important;
+    margin-left: auto;
+    order: 2;
+  }
+
+  .site-header .menu {
+    display: none !important;
+    order: 3;
+    width: 100%;
+    white-space: normal !important;
+    overflow: visible !important;
+  }
+
+  .site-header .nav-actions {
+    display: none !important;
+    order: 4;
+    width: 100%;
+  }
+
+  .site-header.is-open .menu {
+    display: grid !important;
+    grid-template-columns: 1fr !important;
+    gap: 0 !important;
+    border-top: 1px solid var(--line);
+    padding: 10px 0 4px !important;
+  }
+
+  .site-header.is-open .menu a {
+    padding: 12px 4px !important;
+    font-size: 14px !important;
+    border-bottom: 1px solid rgba(230,237,243,.75);
+  }
+
+  .site-header.is-open .menu a::after {
+    display: none !important;
+  }
+
+  .site-header.is-open .menu a.is-current {
+    color: var(--green) !important;
+    font-weight: 900 !important;
+  }
+
+  .site-header.is-open .nav-actions {
+    display: flex !important;
+    align-items: stretch !important;
+    gap: 10px !important;
+    flex-wrap: wrap !important;
+    padding: 8px 0 14px !important;
+  }
+
+  .site-header.is-open .language-switch {
+    width: 100%;
+    justify-content: center;
+  }
+
+  .site-header.is-open .language-switch a {
+    flex: 1;
+  }
+
+  .site-header.is-open .nav-actions .btn {
+    display: inline-flex !important;
+    flex: 1 1 150px;
+    min-height: 46px !important;
+  }
+}
+
+@media (max-width: 780px) {
+  .site-header .header-top {
+    display: none !important;
+  }
+
+  .site-header .brand-logo img {
+    width: 128px !important;
+    max-width: 128px !important;
+  }
+
+  .site-header .mobile-menu-toggle {
+    min-height: 40px;
+    padding: 0 14px;
+  }
+
+  .site-header.is-open .nav-actions .btn-secondary {
+    display: inline-flex !important;
+  }
+}
+
+  
+
+/* ===== Language dropdown ===== */
+.language-switch {
+  display: none !important;
+}
+
+.language-dropdown {
+  position: relative;
+  flex: 0 0 auto;
+}
+
+.language-button {
+  height: 38px;
+  min-width: 70px;
+  padding: 0 14px;
+  border: 1px solid var(--line);
+  border-radius: 999px;
+  background: #fff;
+  color: var(--navy);
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 7px;
+  font-size: 12px;
+  font-weight: 900;
+  letter-spacing: .08em;
+  cursor: pointer;
+}
+
+.language-button:hover {
+  border-color: rgba(21,148,92,.35);
+  color: var(--green);
+  background: #f8fcfa;
+}
+
+.language-caret {
+  font-size: 10px;
+  line-height: 1;
+}
+
+.language-menu {
+  position: absolute;
+  top: calc(100% + 10px);
+  right: 0;
+  min-width: 150px;
+  background: #fff;
+  border: 1px solid var(--line);
+  border-radius: 16px;
+  box-shadow: 0 16px 38px rgba(19,39,68,.12);
+  padding: 8px;
+  display: none;
+  z-index: 1000;
+}
+
+.language-dropdown.is-open .language-menu {
+  display: grid;
+  gap: 4px;
+}
+
+.language-menu a {
+  display: flex;
+  align-items: center;
+  min-height: 38px;
+  padding: 0 12px;
+  border-radius: 11px;
+  color: #435267;
+  font-size: 13px;
+  font-weight: 850;
+  white-space: nowrap;
+}
+
+.language-menu a:hover {
+  color: var(--green);
+  background: #f8fcfa;
+}
+
+@media (max-width: 1040px) {
+  .site-header.is-open .language-dropdown {
+    width: 100%;
+  }
+
+  .site-header.is-open .language-button {
+    width: 100%;
+    height: 44px;
+  }
+
+  .site-header.is-open .language-menu {
+    position: static;
+    width: 100%;
+    margin-top: 8px;
+    box-shadow: none;
+    border-radius: 14px;
+  }
+}
+
+  
+
+/* ===== Product detail pages ===== */
+.product-detail-hero {
+  background:
+    linear-gradient(90deg, rgba(255,255,255,.96), rgba(255,255,255,.90)),
+    radial-gradient(circle at 88% 20%, rgba(21,148,92,.12), transparent 34%),
+    linear-gradient(135deg, #f7fafc, #ffffff);
+  padding: 64px 0 58px;
+  border-bottom: 1px solid var(--line);
+}
+.product-detail-layout {
+  display: grid;
+  grid-template-columns: minmax(0, 1.05fr) minmax(320px, .95fr);
+  gap: 42px;
+  align-items: center;
+  margin-top: 26px;
+}
+.product-detail-kicker {
+  margin-top: 16px;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+.product-detail-kicker span {
+  display: inline-flex;
+  align-items: center;
+  min-height: 32px;
+  padding: 0 12px;
+  border-radius: 999px;
+  background: rgba(21,148,92,.08);
+  color: var(--green);
+  font-size: 12px;
+  font-weight: 900;
+}
+.product-detail-lead {
+  margin: 20px 0 0;
+  max-width: 760px;
+  color: var(--muted);
+  font-size: 17px;
+  line-height: 2;
+}
+.product-detail-image {
+  background: #fff;
+  border: 1px solid var(--line);
+  border-radius: 28px;
+  padding: 24px;
+  box-shadow: var(--shadow);
+}
+.product-detail-image img {
+  width: 100%;
+  border-radius: 20px;
+  background: #f8fbfd;
+}
+.product-strength-grid,
+.product-use-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 18px;
+}
+.product-strength-card,
+.product-use-card,
+.product-note-card {
+  background: #fff;
+  border: 1px solid var(--line);
+  border-radius: 22px;
+  padding: 24px;
+  box-shadow: 0 12px 30px rgba(19,39,68,.055);
+}
+.product-strength-card span,
+.product-use-card span {
+  display: block;
+  color: var(--green);
+  font-size: 12px;
+  font-weight: 900;
+  letter-spacing: .14em;
+  margin-bottom: 10px;
+}
+.product-strength-card h3,
+.product-use-card h3,
+.product-note-card h3 {
+  margin: 0;
+  color: var(--navy);
+  font-size: 20px;
+  line-height: 1.45;
+}
+.product-strength-card p,
+.product-use-card p,
+.product-note-card p {
+  margin: 10px 0 0;
+  color: var(--muted);
+  line-height: 1.9;
+  font-size: 14px;
+}
+.spec-table {
+  border: 1px solid var(--line);
+  border-radius: 24px;
+  overflow: hidden;
+  background: #fff;
+  box-shadow: var(--shadow);
+}
+.spec-row {
+  display: grid;
+  grid-template-columns: 260px minmax(0, 1fr);
+  border-bottom: 1px solid var(--line);
+}
+.spec-row:last-child { border-bottom: 0; }
+.spec-head {
+  background: #f7fafc;
+  color: var(--navy);
+  font-weight: 900;
+  padding: 16px 20px;
+  border-right: 1px solid var(--line);
+}
+.spec-body {
+  padding: 16px 20px;
+  color: #42546a;
+}
+.product-detail-note {
+  margin-top: 18px;
+  color: var(--muted);
+  font-size: 13px;
+  line-height: 1.85;
+}
+.product-detail-cta {
+  background: linear-gradient(135deg, var(--navy), #183b5d);
+  color: #fff;
+  border-radius: 30px;
+  padding: 42px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 24px;
+  box-shadow: 0 18px 46px rgba(19,39,68,.16);
+}
+.product-detail-cta h2 { margin: 0; font-size: 30px; line-height: 1.35; }
+.product-detail-cta p { margin: 12px 0 0; color: #d8e2eb; line-height: 1.85; }
+.product-detail-nav {
+  margin-top: 26px;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+.product-detail-nav a {
+  display: inline-flex;
+  min-height: 40px;
+  align-items: center;
+  border: 1px solid var(--line);
+  border-radius: 999px;
+  padding: 0 14px;
+  font-size: 13px;
+  font-weight: 800;
+  color: #42546a;
+  background: #fff;
+}
+.product-detail-nav a:hover { color: var(--green); border-color: rgba(21,148,92,.35); }
+@media (max-width: 1040px) {
+  .product-detail-layout,
+  .product-strength-grid,
+  .product-use-grid { grid-template-columns: 1fr; }
+  .spec-row { grid-template-columns: 1fr; }
+  .spec-head { border-right: 0; border-bottom: 1px solid var(--line); }
+  .product-detail-cta { flex-direction: column; align-items: flex-start; }
+}
+
+
+@media (max-width: 780px) {
+  .product-detail-hero { padding: 42px 0 40px; }
+  .product-detail-layout { gap: 22px; }
+  .product-detail-lead { font-size: 15px; line-height: 1.85; }
+  .product-detail-image { padding: 12px; border-radius: 18px; }
+  .product-detail-image img { border-radius: 14px; }
+  .product-strength-card, .product-use-card, .product-note-card { padding: 20px; }
+  .spec-table { border-radius: 18px; overflow: hidden; }
+  .spec-row { display: block; }
+  .spec-head { border-right: 0; border-bottom: 1px solid var(--line); padding: 12px 14px; }
+  .spec-body { padding: 12px 14px; word-break: break-word; overflow-wrap: anywhere; }
+  .product-detail-cta { padding: 28px 22px; border-radius: 22px; }
+  .product-detail-cta h2 { font-size: 24px; }
+  .product-detail-cta .btn, .product-detail-hero .btn { width: 100%; }
+  .product-detail-hero .hero-actions { flex-direction: column; align-items: stretch; }
+}
+
+</style>
+<link rel="canonical" href="https://ekido.hhw31.com/en/product-ydkc-60-80.html" />
+<link href="../favicon.ico" rel="icon"/>
+<link href="../apple-touch-icon.png" rel="apple-touch-icon"/>
+<meta content="index, follow" name="robots"/>
+<meta content="Ekido New Energy Co., Ltd." property="og:site_name"/>
+<meta content="website" property="og:type"/>
+<meta property="og:title" content="YDKC-60-80 DC Fast Charger | Ekido New Energy Co., Ltd." />
+<meta property="og:description" content="A balanced standard model for sites that need more charging speed than entry-level DC chargers while avoiding the scale of high-output systems." />
+<meta property="og:url" content="https://ekido.hhw31.com/en/product-ydkc-60-80.html" />
+<meta content="https://ekido.hhw31.com/assets/images/ogp-ekido.png" property="og:image"/>
+<meta content="summary_large_image" name="twitter:card"/>
+<meta name="twitter:title" content="YDKC-60-80 DC Fast Charger | Ekido New Energy Co., Ltd." />
+<meta name="twitter:description" content="A balanced standard model for sites that need more charging speed than entry-level DC chargers while avoiding the scale of high-output systems." />
+<meta content="https://ekido.hhw31.com/assets/images/ogp-ekido.png" name="twitter:image"/>
+</head>
+<body><header class="site-header">
+<div class="header-top">
+<div class="container header-top-inner">
+<span>EV charging infrastructure for businesses and facilities</span>
+<div class="header-top-links">
+<a href="index.html#flow">Implementation Flow</a>
+<a href="index.html#faq">FAQ</a>
+</div>
+</div>
+</div>
+<div class="header-main">
+<div class="container nav">
+<a aria-label="EKIDO" class="brand-logo" href="index.html">
+<img alt="EKIDO logo" src="../assets/images/ekido-001.png"/>
+</a>
+<button aria-controls="mobileMenu" aria-expanded="false" class="mobile-menu-toggle" type="button">
+<span>Menu</span>
+<span aria-hidden="true" class="mobile-menu-lines"></span>
+</button>
+<nav aria-label="Main navigation" class="menu" id="mobileMenu">
+<a href="index.html#reason">Why EKIDO</a><a href="index.html#solution">Solutions</a><a class="is-current" href="products.html">Products</a><a href="projects.html">Projects</a><a href="technology.html">Technology</a><a href="company.html">Company</a>
+</nav>
+<div class="nav-actions">
+<div class="language-dropdown">
+<button aria-controls="langMenu-products" aria-expanded="false" class="language-button" type="button">
+<span>EN</span><span aria-hidden="true" class="language-caret">▾</span>
+</button>
+<div class="language-menu" id="langMenu-products">
+<a href="../product-ydkc-60-80.html" lang="ja">JP | Japanese</a>
+<a href="../zh/product-ydkc-60-80.html" lang="zh">CN | Chinese</a>
+</div>
+</div>
+<a class="btn btn-secondary" href="contact.html">Request Materials</a>
+<a class="btn btn-primary" href="contact.html">Contact</a>
+</div>
+</div>
+</div>
+</header>
+
+
+<main>
+<section class="product-detail-hero">
+<div class="container">
+<div class="breadcrumb"><a href="index.html">Home</a><span>›</span><a href="products.html">Products</a><span>›</span><span>YDKC-60-80</span></div>
+<div class="product-detail-layout">
+<div>
+<div class="label">DC FAST CHARGER</div>
+<h1>YDKC-60-80 DC Fast Charger</h1>
+<p class="product-detail-lead">A 60–80kW standard DC fast charger that balances charging speed, installation scale, and operating needs. It is suitable for commercial facilities, public parking areas, and business sites with regular charging demand.</p>
+<div class="product-detail-kicker"><span>Commercial facilities</span><span>Public parking</span><span>Standard deployment</span></div>
+<div class="hero-actions">
+<a class="btn btn-primary" href="contact.html">Ask About This Product</a>
+<a class="btn btn-secondary" href="products.html">Back to Products</a>
+</div>
+</div>
+<div class="product-detail-image"><img src="../assets/images/product-official-02.png" alt="DC Fast Charger – Standard Type" /></div>
+</div>
+</div>
+</section>
+<section class="section-soft">
+<div class="container">
+<div class="section-head"><div class="label">ADVANTAGES</div><h2>Product Advantages</h2></div>
+<div class="product-strength-grid"><article class="product-strength-card"><span>01</span><h3>Balanced output range</h3><p>It offers better turnover than 30–40kW units while remaining easier to plan than 120kW+ high-output equipment.</p></article>
+<article class="product-strength-card"><span>02</span><h3>Suitable for many site types</h3><p>Commercial facilities, public parking areas, and business sites can use this output range as a practical starting point.</p></article>
+<article class="product-strength-card"><span>03</span><h3>Easy to plan for expansion</h3><p>Utilization can be monitored first, with future expansion to higher output or additional units.</p></article></div>
+</div>
+</section>
+<section>
+<div class="container">
+<div class="section-head"><div class="label">SPECIFICATIONS</div><h2>Key Specifications</h2></div>
+<div class="spec-table"><div class="spec-row"><div class="spec-head">Model</div><div class="spec-body">YDKC-60-80</div></div>
+<div class="spec-row"><div class="spec-head">Rated Output</div><div class="spec-body">60–80kW</div></div>
+<div class="spec-row"><div class="spec-head">Input Voltage</div><div class="spec-body">AC380V ±15%, three-phase five-wire</div></div>
+<div class="spec-row"><div class="spec-head">Input Frequency</div><div class="spec-body">50Hz ±1Hz</div></div>
+<div class="spec-row"><div class="spec-head">Output Voltage</div><div class="spec-body">DC200–750V / DC200–1000V</div></div>
+<div class="spec-row"><div class="spec-head">Max Current per Connector</div><div class="spec-body">150–200A</div></div>
+<div class="spec-row"><div class="spec-head">Efficiency</div><div class="spec-body">≥95%</div></div>
+<div class="spec-row"><div class="spec-head">Upper-level Communication</div><div class="spec-body">Ethernet / 4G optional</div></div>
+<div class="spec-row"><div class="spec-head">Cooling Method</div><div class="spec-body">Air cooling</div></div>
+<div class="spec-row"><div class="spec-head">Protection Rating</div><div class="spec-body">IP54</div></div>
+<div class="spec-row"><div class="spec-head">Protection Functions</div><div class="spec-body">Surge, overcurrent, overvoltage, overtemperature, undervoltage, and short-circuit protection</div></div>
+<div class="spec-row"><div class="spec-head">User Interface</div><div class="spec-body">7-inch touchscreen, card, QR code, LED indicator</div></div>
+<div class="spec-row"><div class="spec-head">Charging Modes</div><div class="spec-body">Auto full charge, time-based, energy-based, amount-based, etc.</div></div>
+<div class="spec-row"><div class="spec-head">Operating Temperature</div><div class="spec-body">-20℃ to 50℃</div></div>
+<div class="spec-row"><div class="spec-head">Reference Standard</div><div class="spec-body">GB/T 18487-2015</div></div>
+<div class="spec-row"><div class="spec-head">Options</div><div class="spec-body">AC contactor</div></div></div>
+<p class="product-detail-note"><strong>Specification note：</strong>Specifications are based on available product materials. Final configuration, local compliance, grid conditions, and installation requirements should be confirmed for each project.</p>
+<p class="product-detail-note product-market-note"><strong>For installation and operation in Japan:</strong> Site conditions, power supply, construction requirements, and applicable laws and standards must be reviewed in advance. Final configuration, work scope, and maintenance response should be confirmed for each project.</p>
+</div>
+</section>
+<section class="section-soft">
+<div class="container">
+<div class="section-head"><div class="label">APPLICATIONS</div><h2>Recommended Applications</h2></div>
+<div class="product-use-grid"><article class="product-use-card"><span>01</span><h3>Commercial facilities</h3><p>Supports charging during shopping or facility use and improves parking convenience.</p></article>
+<article class="product-use-card"><span>02</span><h3>Public parking areas</h3><p>Suitable for sites that need reasonable charging turnover.</p></article>
+<article class="product-use-card"><span>03</span><h3>Business campuses</h3><p>Useful for employee, visitor, and business vehicle charging.</p></article></div>
+<div class="product-note-card" style="margin-top:20px;"><h3>What to Confirm Before Implementation</h3><p>EV charging equipment should be selected not only by output, but also by power supply conditions, installation distance, available space, user flow, operation method, and local requirements. Clarifying site conditions first helps avoid over- or under-specification.</p></div>
+<div class="product-note-card product-consult-card" style="margin-top:20px;"><h3>If you are not sure whether this product fits your site, please contact us</h3><p>Share your installation location, expected number of units, use case, parking duration, and power supply conditions. We can help organize suitable product options and implementation patterns, even at an early planning stage.</p></div>
+<div class="product-detail-nav"><a href="product-ydkc-30-40.html">DC Fast Charger – Compact Type</a>
+<a href="product-ydkc-120-240.html">DC Fast Charger – High-Output Type</a>
+<a href="product-ydkc-240-480.html">High-Power DC Charging System</a>
+<a href="product-ydkc-480-f8.html">Flexible Charging System</a>
+<a href="product-ydac-7000.html">7kW AC Charger</a>
+<a href="product-ydac-14000.html">14kW AC Charger</a></div>
+</div>
+</section>
+<section>
+<div class="container">
+<div class="product-detail-cta">
+<div><h2>Need help choosing the right product for your site?</h2><p>We can review your site, expected unit count, parking duration, and operation method to propose a suitable configuration.</p></div>
+<div style="display:flex; gap:12px; flex-wrap:wrap;">
+<a class="btn btn-primary" href="contact.html">Contact Us</a>
+<a class="btn btn-secondary" href="products.html">Back to Products</a>
+</div>
+</div>
+</div>
+</section>
+</main>
+
+<script>
+document.addEventListener('DOMContentLoaded', function () {
+  const header = document.querySelector('.site-header');
+  const seen = new Set();
+  const revealList = [];
+  const selectors = [
+    'main > section', 'main > article', 'main .hero-copy', 'main .hero-visual',
+    'main .reason-card', 'main .feature-card', 'main .stat-card', 'main .product-card',
+    'main .case-card', 'main .flow-step', 'main .faq-item', 'main .overview-card',
+    'main .cert-card', 'main .partner-card', 'main .timeline-item', 'main .project-card',
+    'main .official-row', 'main .contact-card', 'main .contact-panel', 'main .detail-card'
+  ];
+  selectors.forEach(function(selector){
+    document.querySelectorAll(selector).forEach(function(el){
+      if (header && header.contains(el)) return;
+      if (seen.has(el)) return;
+      seen.add(el);
+      revealList.push(el);
+    });
+  });
+  revealList.forEach(function(el, index){
+    el.classList.add('reveal-on-scroll');
+    el.style.setProperty('--reveal-delay', Math.min(index * 40, 240) + 'ms');
+  });
+  if (window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
+    revealList.forEach(function(el){ el.classList.add('is-visible'); });
+    return;
+  }
+  const io = new IntersectionObserver(function(entries){
+    entries.forEach(function(entry){
+      if (entry.isIntersecting) {
+        entry.target.classList.add('is-visible');
+        io.unobserve(entry.target);
+      }
+    });
+  }, { threshold: 0.12, rootMargin: '0px 0px -8% 0px' });
+  revealList.forEach(function(el){ io.observe(el); });
+  setTimeout(function(){
+    revealList.forEach(function(el){
+      const rect = el.getBoundingClientRect();
+      if (rect.top < window.innerHeight * 0.92) {
+        el.classList.add('is-visible');
+        io.unobserve(el);
+      }
+    });
+  }, 60);
+});
+</script>
+<script>
+(function () {
+  function closeAllLanguageMenus(except) {
+    document.querySelectorAll(".language-dropdown.is-open").forEach(function (dropdown) {
+      if (except && dropdown === except) return;
+      dropdown.classList.remove("is-open");
+      const btn = dropdown.querySelector(".language-button");
+      if (btn) btn.setAttribute("aria-expanded", "false");
+    });
+  }
+
+  document.addEventListener("click", function (event) {
+    const button = event.target.closest(".language-button");
+    if (button) {
+      const dropdown = button.closest(".language-dropdown");
+      if (!dropdown) return;
+      event.preventDefault();
+      event.stopPropagation();
+
+      const willOpen = !dropdown.classList.contains("is-open");
+      closeAllLanguageMenus(dropdown);
+      dropdown.classList.toggle("is-open", willOpen);
+      button.setAttribute("aria-expanded", willOpen ? "true" : "false");
+      return;
+    }
+
+    if (!event.target.closest(".language-dropdown")) {
+      closeAllLanguageMenus();
+    }
+  });
+
+  document.addEventListener("keydown", function (event) {
+    if (event.key === "Escape") {
+      closeAllLanguageMenus();
+    }
+  });
+})();
+</script>
+<footer>
+<div class="footer-overview">
+<div class="container footer-overview-grid">
+<div class="footer-column">
+<h3>Products</h3>
+<ul class="product-links-grid">
+<li><a href="products.html">CARO 6kW AC Charger</a></li>
+<li><a href="products.html">TARO 6kW AC Charger</a></li>
+<li><a href="products.html">ECHO V2H Bidirectional Charger</a></li>
+<li><a href="products.html">TURBO CHAdeMO Fast Charger</a></li>
+<li><a href="index.html#solution">Residential AC Charging</a></li>
+<li><a href="index.html#solution">Commercial AC Charging</a></li>
+<li><a href="index.html#solution">V2H / Solar-storage Integration</a></li>
+<li><a href="index.html#solution">Fast-Charging Stations</a></li>
+</ul>
+</div>
+<div class="footer-column">
+<h3>Company</h3>
+<ul>
+<li><a href="company.html">About EKIDO</a></li>
+<li><a href="index.html#reason">Why EKIDO</a></li>
+<li><a href="projects.html">Projects</a></li>
+<li><a href="index.html#flow">Implementation Flow</a></li>
+<li><a href="index.html#faq">FAQ</a></li>
+</ul>
+</div>
+<div class="footer-column">
+<h3>Services</h3>
+<ul>
+<li><a href="index.html#solution">EV Charging Infrastructure</a></li>
+<li><a href="products.html">Product Lineup</a></li>
+<li><a href="technology.html">Technology &amp; Certifications</a></li>
+<li><a href="contact.html">Implementation Consultation</a></li>
+<li><a href="contact.html">Request Materials</a></li>
+</ul>
+</div>
+<div class="footer-column">
+<h3>Contact</h3>
+<ul>
+<li><a href="contact.html">Contact Form</a></li>
+<li><a href="contact.html">Consultation in Japan</a></li>
+<li><a href="contact.html">Product Inquiries</a></li>
+</ul>
+</div>
+</div>
+</div>
+<div class="footer-bottom">
+<div class="container footer-bottom-inner">
+<a aria-label="EKIDO" class="footer-bottom-logo" href="index.html">
+<img alt="EKIDO logo" src="../assets/images/ekido-001.png"/>
+</a>
+<div class="footer-bottom-links">
+<span>© 2026 EKIDO / Ekido New Energy Co., Ltd. All Rights Reserved.</span>
+<a href="privacy.html">Privacy Policy</a>
+<a href="index.html">Sitemap</a>
+</div>
+</div>
+</div>
+</footer></body>
+</html>
